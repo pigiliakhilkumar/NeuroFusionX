@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 233 95% 19%;
+    --foreground: 0 0% 100%;
+    --card: 233 95% 19%;
+    --card-foreground: 0 0% 100%;
+    --popover: 207 95% 27%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 193 100% 42%;
+    --primary-foreground: 233 95% 19%;
+    --secondary: 207 100% 36%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 100%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 193 100% 42%;
+    --accent-foreground: 233 95% 19%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 100% / 0.1;
+    --input: 0 0% 100% / 0.1;
+    --ring: 193 100% 42%;
+    --radius: 0.375rem;
+    --sidebar-background: 233 95% 19%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 193 100% 42%;
+    --sidebar-primary-foreground: 233 95% 19%;
+    --sidebar-accent: 193 100% 42% / 0.15;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 100% / 0.1;
+    --sidebar-ring: 193 100% 42%;
+  }
+
+  body {
+    @apply bg-[#03045E] text-white;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  * {
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #03045E;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #00B4D8;
+    border-radius: 2px;
+  }
+}
